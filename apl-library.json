@@ -1,20 +1,20 @@
 {
-  "name": "django_crum",
-  "package": "django-crum",
-  "version": "1.0.0",
-  "title": "مكتبة django_crum — مكتبة crum للغة APL للغة APL",
-  "description": "مكتبة crum للغة APL. كلمات عربية للغة APL تلف حزمة crum.",
-  "entry": "django_crum_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-crum"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_crum"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_crum"
+ "name": "django_crum",
+ "package": "django-crum",
+ "version": "1.0.0",
+ "title": "مكتبة django_crum للغة APL",
+ "description": "مكتبة crum للغة APL. كلمات عربية للغة APL تلف حزمة crum.",
+ "entry": "django_crum_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-crum"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_crum"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_crum"
 }
